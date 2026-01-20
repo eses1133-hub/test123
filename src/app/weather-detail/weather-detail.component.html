@@ -1,0 +1,92 @@
+<!-- <div class="blockClass"> -->
+
+
+<!-- @for(data of dataInfo; track $index){ -->
+<!-- <div class="divClass">
+  <label>
+  @if(selectedConent=="溫度" || selectedConent=="露點溫度" || selectedConent=="相對濕度" ||
+      selectedConent=="體感溫度" || selectedConent=="舒適度指數" || selectedConent=="風速" ||
+      selectedConent=="風向"){
+    時間:&nbsp;&nbsp;{{data.DataTime | date: 'yyyy/MM/dd HH:mm'}}
+  }@else if(selectedConent=="3小時降雨機率" || selectedConent=="天氣現象" || selectedConent=="天氣預報綜合描述"){
+    起始時間:&nbsp;&nbsp;{{data.StartTime | date: 'yyyy/MM/dd HH:mm'}}
+    <br>
+    結束時間:&nbsp;&nbsp;{{data.EndTime | date: 'yyyy/MM/dd HH:mm'}}
+  }
+  </label>
+
+  <br>
+  <label>{{selectedConent}}:&nbsp;&nbsp;
+  @if(selectedConent=="溫度"){
+    {{data.ElementValue[0].Temperature}}
+  }@else if(selectedConent=="露點溫度"){
+    {{data.ElementValue[0].DewPoint}}
+  }@else if(selectedConent=="相對濕度"){
+    {{data.ElementValue[0].RelativeHumidity}}
+  }@else if(selectedConent=="體感溫度"){
+    {{data.ElementValue[0].ApparentTemperature}}
+  }@else if(selectedConent=="舒適度指數"){
+    {{data.ElementValue[0].ComfortIndexDescription}}
+  }@else if(selectedConent=="風速"){
+    {{data.ElementValue[0].WindSpeed}}
+  }@else if(selectedConent=="風向"){
+    {{data.ElementValue[0].WindDirection}}
+  }@else if(selectedConent=="3小時降雨機率"){
+    {{data.ElementValue[0].ProbabilityOfPrecipitation}}
+  }@else if(selectedConent=="天氣現象"){
+    {{data.ElementValue[0].Weather}}
+  }@else if(selectedConent=="天氣預報綜合描述"){
+    <br>{{data.ElementValue[0].WeatherDescription}}
+  }
+  </label>
+</div> -->
+
+<table>
+    <tr>
+      @if(selectedConent=="溫度" || selectedConent=="露點溫度" || selectedConent=="相對濕度" ||
+          selectedConent=="體感溫度" || selectedConent=="舒適度指數" || selectedConent=="風速" ||
+          selectedConent=="風向"){
+        <th>時間</th>
+      }@else if(selectedConent=="3小時降雨機率" || selectedConent=="天氣現象" || selectedConent=="天氣預報綜合描述"){
+        <th>起始時間</th>
+        <th>結束時間</th>
+      }
+      <th>{{selectedConent}}</th>
+
+    </tr>
+@for(data of dataInfo; track $index){
+    <tr>
+      @if(selectedConent=="溫度" || selectedConent=="露點溫度" || selectedConent=="相對濕度" ||
+          selectedConent=="體感溫度" || selectedConent=="舒適度指數" || selectedConent=="風速" ||
+          selectedConent=="風向"){
+        <td>{{data.DataTime | date: 'yyyy/MM/dd HH:mm'}}</td>
+      }@else if(selectedConent=="3小時降雨機率" || selectedConent=="天氣現象" || selectedConent=="天氣預報綜合描述"){
+        <td>{{data.StartTime | date: 'yyyy/MM/dd HH:mm'}}</td>
+        <td>{{data.EndTime | date: 'yyyy/MM/dd HH:mm'}}</td>
+      }
+      @if(selectedConent=="溫度"){
+        <td>{{data.ElementValue[0].Temperature}}</td>
+      }@else if(selectedConent=="露點溫度"){
+        <td>{{data.ElementValue[0].DewPoint}}</td>
+      }@else if(selectedConent=="相對濕度"){
+        <td>{{data.ElementValue[0].RelativeHumidity}}</td>
+      }@else if(selectedConent=="體感溫度"){
+        <td>{{data.ElementValue[0].ApparentTemperature}}</td>
+      }@else if(selectedConent=="舒適度指數"){
+        <td>{{data.ElementValue[0].ComfortIndexDescription}}</td>
+      }@else if(selectedConent=="風速"){
+        <td>{{data.ElementValue[0].WindSpeed}}</td>
+      }@else if(selectedConent=="風向"){
+        <td>{{data.ElementValue[0].WindDirection}}</td>
+      }@else if(selectedConent=="3小時降雨機率"){
+        <td>{{data.ElementValue[0].ProbabilityOfPrecipitation}}</td>
+      }@else if(selectedConent=="天氣現象"){
+        <td>{{data.ElementValue[0].Weather}}</td>
+      }@else if(selectedConent=="天氣預報綜合描述"){
+        <td>{{data.ElementValue[0].WeatherDescription}}</td>
+      }
+    </tr>
+}
+<!-- } -->
+</table>
+<!-- </div> -->

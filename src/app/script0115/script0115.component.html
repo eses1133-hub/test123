@@ -1,0 +1,55 @@
+<!-- 創建圖表 練習 -->
+<!-- id是這個標籤的身分證號碼 同一個html中ID不能重複 -->
+<!-- <canvas id="chart"></canvas> -->
+@for(part of chartArray;track $index){
+  <canvas [id]="part.id"></canvas>
+}
+
+
+<!-- 下拉式選單:Angular套件款 -->
+<!-- <mat-form-field>
+  <mat-label>Select an option</mat-label>
+  <mat-select [(value)]="selected">
+    <mat-option>None</mat-option>
+    <mat-option value="option1">Option 1</mat-option>
+    <mat-option value="option2">Option 2</mat-option>
+    <mat-option value="option3">Option 3</mat-option>
+  </mat-select>
+</mat-form-field> -->
+
+
+<!-- 下拉式選單:自訂款 -->
+<!-- <select [(ngModel)]="selectData">
+  @for(item of selectArray;track $index){
+  <option [value]="item.value">{{item.name}}</option>
+  }
+
+</select>
+<h5>使用者選擇的內容:{{selectData}}</h5> -->
+
+
+
+<!-- 新增Tab的頁簽 -->
+<!-- <nav mat-tab-nav-bar [tabPanel]="tabPanel">
+  @for (link of links; track $index) {
+    <a mat-tab-link
+      (click)="activeLink = link.name"
+      [active]="activeLink == link.name"
+      [routerLink]="link.routerName"> {{link.name}} </a>
+  } -->
+  <!-- <a mat-tab-link disabled>Disabled Link</a> -->
+<!-- </nav>
+<mat-tab-nav-panel #tabPanel> -->
+  <!-- 切換畫面的內容寫於其中 -->
+  <!-- <router-outlet></router-outlet> -->
+
+<!-- </mat-tab-nav-panel> -->
+
+
+
+
+
+<!-- 動態觸發 ngClass : 可直接寫判斷，若需複雜判斷，也可寫方法 -->
+<!-- <h3 [ngClass] ="test()" >Allen</h3> -->
+<!-- <h3 [ngClass] ="{'h3Css' : booleanData == true, 'h3Css2' : booleanData == false}" >Allen</h3> -->
+<!-- <button (click)="changeNgClass()">觸發ngClass</button> -->

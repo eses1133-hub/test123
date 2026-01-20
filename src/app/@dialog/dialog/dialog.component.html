@@ -1,0 +1,12 @@
+<!-- dialog的標題 -->
+ <h2 mat-dialog-title>標題</h2>
+<!-- dialog的內容 -->
+  <mat-dialog-content>
+  <p>訊息:&nbsp;{{data}}</p>
+ </mat-dialog-content>
+<!-- dialog的按鈕 -->
+ <mat-dialog-actions>
+  <button (click)="cancel()">取消</button>
+  &nbsp;
+  <button (click)="confirm()">確定</button>
+ </mat-dialog-actions>

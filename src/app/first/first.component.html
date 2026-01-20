@@ -1,0 +1,41 @@
+<!-- <p>first works!</p> -->
+<!-- <h2 style="font-weight: bold;">First Component的內容</h2> -->
+<p class="title">First Component : Service練習</p>
+<label style="font-size: 13px;color: rgb(246, 65, 65);">First Component的上方區塊輸入資訊，會同步於Second Component的上方區塊。</label>
+<br>
+<label>使用者名稱:</label>
+&nbsp;
+<input [(ngModel)]="inputName">
+<br>
+<label>使用者Email:</label>
+&nbsp;
+<input [(ngModel)]="inputEmail">
+<br>
+<label>使用者Age:</label>
+&nbsp;
+<input [(ngModel)]="inputAge">
+<br>
+<!-- <button (click)="sendData()">A頁面資料傳遞</button> -->
+<router-outlet></router-outlet>
+<hr class="hrClass">
+<!-- 組件會因為你在組件的TS中全域變數前面加上@Input()而新增一個屬性繫節 -->
+<!-- 屬性繫節[]的名稱就是你的變數名稱 後面放的內容就會傳遞進去組建中 -->
+<!-- <app-second [userName]="inputName"
+            [userEmail]="inputEmail"
+            [userAge]="inputAge">
+</app-second> -->
+<!-- 事件繫節() -->
+<!-- event用來代表你output出來的內容 -->
+<!-- 寫法固定 不可以自己取名 -->
+<label>使用者名稱:</label>{{outputName}}
+<br>
+<label>使用者Email:</label>{{outputEmail}}
+<br>
+<label>使用者Age:</label>{{outputAge}}
+<hr style="height: 2px;background-color: black;">
+<app-second [userName]="inputName"
+            [userEmail]="inputEmail"
+            [userAge]="inputAge"
+            (outputEmit)="test($event)"
+            ></app-second>
+

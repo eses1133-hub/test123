@@ -1,0 +1,14 @@
+<p class="title">練習-0109</p>
+@if(loading2){
+<mat-spinner [diameter]="50"></mat-spinner>
+<div class="overlay"></div>
+}
+
+<button (click)="showLoading()">Button</button>
+<br><br>
+<button (click)="showLoading()">修改可以被訂閱的值</button>
+<!-- <button (click)="showDialog()">Dialog</button> -->
+
+<h5>我是頁面A的內容 我訂閱了一個值，它的內容為:{{test}}</h5>
+
+<router-outlet></router-outlet>

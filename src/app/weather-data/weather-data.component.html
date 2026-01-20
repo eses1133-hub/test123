@@ -1,0 +1,62 @@
+<div style="background-color: rgb(190, 226, 227);">
+<p class="title">天氣預報 :&nbsp;<!-- {{city}} -->
+  <select [(ngModel)]="city" (change)="getWeather(city)"
+          style="border-radius: 20px;border: 2px; background-color: rgb(213, 224, 248); border-color:rgb(127, 200, 255);height: 30px;" >
+    <option>請選擇城市</option>
+    @for(item of citiesList;track $index){
+        <option [value]="item.cityId">{{item.cityName}}</option>
+    }
+  </select>
+</p>
+
+<div class="locationDiv">
+@for(item of areas;track $index){
+<button (click)="selectArea([item.LocationName],$index)"
+        class="locationCss"
+        [class.active]="selectedArea == item.LocationName">
+  {{item.LocationName}}
+</button>
+&nbsp;
+}
+</div>
+<br>
+
+<div class="elementDiv">
+@for(item of elemants;track $index){
+<button (click)="selectContent([item.ElementName],$index)"
+         class="elementCss"
+        [class.active]="selectedConent == item.ElementName">
+  {{item.ElementName}}
+</button>
+&nbsp;
+}
+</div>
+<br>
+<hr>
+<div style="text-align: center;">
+
+
+<label class="selectItem">所選擇區域:</label>&nbsp;
+<label style="border-radius: 50px;border-color: beige; background-color: rgb(152, 218, 139);">{{selectedArea}}</label>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<label class="selectItem">所選擇氣象:</label>&nbsp;
+<label style="border-radius: 50px;border-color: beige; background-color: rgb(255, 144, 108);">{{selectedConent}}</label>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<label class="selectItem">所選擇時間區域:</label>&nbsp;
+  <select [(ngModel)]="time" (change)="selectTime()"
+          style="border-radius: 20px;border: 2px; background-color: rgb(104, 183, 217); border-color:rgb(127, 200, 255);height: 30px;" >
+    @for(item of timeInterval;track $index){
+        <option [value]="item">{{item}}</option>
+    }
+  </select>
+
+</div>
+
+<br><br>
+<app-weather-detail [dataInfo]="dataTime"
+                    [elemants]="elemants"
+                    [selectedConent]="selectedConent"
+                    [timeInterval]="time">
+</app-weather-detail>
+
+</div>

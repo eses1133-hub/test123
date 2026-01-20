@@ -1,0 +1,7 @@
+<p class="title">待辦清單</p>
+<button (click)="addItem()">+ 新增</button>
+@for(item of toDoItem;track $index){
+<ul>
+  <li><input type="checkbox"><label (click)="editItem()">{{item.id}}</label></li>
+</ul>
+}

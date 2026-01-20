@@ -1,0 +1,54 @@
+<div >
+<p style="font-size: 28px; color: rgb(32, 4, 86) ;font-weight: bold;margin: 0px;">作品集</p>
+</div>
+<br>
+<button (click)="changeMain()" style="border-radius: 5px; background-color: beige;">回首頁</button>
+&nbsp;&nbsp;
+<button (click)="goQuestionaire()"
+        style="border-radius: 5px; background-color: rgb(9, 67, 182);
+        color: white; border-color: transparent;">問卷系統</button>
+<br><br>
+<table>
+  <tr>
+    <th>HTML練習</th>
+    <th>CSS練習</th>
+    <th>Router練習</th>
+    <th>履歷</th>
+    <th>BMI計算機</th>
+    <th>等級計算機</th>
+  </tr>
+  <tr>
+    <td><a routerLink="/practiceHtml" routerLinkActive="activeCss">HTML Practice</a></td>
+    <td><a routerLink="/practiceCss" routerLinkActive="activeCss">CSS Practice</a></td>
+    <td><a routerLink="/practiceRouter" routerLinkActive="activeCss">Router Practice</a></td>
+    <td><a routerLink="/resume" routerLinkActive="activeCss">Resume</a></td>
+    <td><a routerLink="/bmi" routerLinkActive="activeCss">BMI System</a></td>
+    <td><a routerLink="/levelSystem" routerLinkActive="activeCss">Level System</a></td>
+  </tr>
+</table>
+<br>
+
+<table>
+  <tr>
+    <th>HTML迴圈練習</th>
+    <th>待辦事項練習</th>
+    <th>天氣資料</th>
+    <th>Dialog/訂閱練習</th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+  <td><a routerLink="/script0109" routerLinkActive="activeCss">Practice0109</a></td>
+    <td><a routerLink="/to-do-list" routerLinkActive="activeCss">To-do List</a></td>
+    <td><a routerLink="/weather-data" routerLinkActive="activeCss">Weather Data</a></td>
+    <td><a routerLink="/script0119" routerLinkActive="activeCss">script0119</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<!-- <a routerLink="/script0114" >script0114</a>
+<a routerLink="/script0115" >script0115</a> -->
+<a routerLink="/script0120" >script0120</a>
+<br>
+<hr>
+<router-outlet></router-outlet>

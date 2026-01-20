@@ -1,0 +1,31 @@
+// 頂部導航欄
+// flex是分別設置flex-grow=1、flex-shrink=1、flex-basis=auto
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+
+
+
+
+
+
+// //側邊導航欄
+// .example-container {
+//   // min-width: 100vw; //滿版
+//   // min-height: 100vw;
+//   width: 500px;
+//   height: 300px;
+//   border: 1px solid rgba(0, 0, 0, 0.5);
+// }
+
+// .example-sidenav-content {
+//   display: flex;
+//   height: 100%;
+//   align-items: center;
+//   justify-content: center;
+// }
+
+// .example-sidenav {
+//   padding: 20px;
+// }

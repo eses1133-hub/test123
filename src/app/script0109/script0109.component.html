@@ -1,0 +1,32 @@
+<p class="title">迴圈練習</p>
+
+@for(data of userArray; track $index){
+<div class="forClass">
+  <h3 style="text-align: center;color: darkgreen;">{{data.userName}}</h3>
+  <p style="color: darkgreen; margin: 6px;">擁有道具:</p>
+  <ul>
+    @for(props of data.props; track $index){
+    <li style="color: darkgreen;">{{props.propsName}}&nbsp;&nbsp;數量:{{props.amount}}</li>
+    }
+  </ul>
+</div>
+<br>
+}
+
+
+
+
+
+<!-- HTML中的for迴圈 -->
+ <!-- track $index Angular用來處理資料修改的唯一值 -->
+<!-- 一般for迴圈 -->
+ <!-- @for(data of arrayData; track $index){
+  <h4>{{data}}</h4>
+ } -->
+ <!-- json資料的迴圈 -->
+<!-- @for(data of arrayData3; track $index){
+  @for(data2 of data.userData; track $index){
+    <h4>{{data2.userId}}</h4>
+  }
+} -->
+

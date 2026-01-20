@@ -1,0 +1,32 @@
+<div class="divB">
+<!-- 練習-等級計算機 -->
+
+<button (click)="reset()" style="float: right;">重置</button>
+<br>
+<h2 style="color: rgb(95, 19, 2);">等級計算機</h2>
+<hr style="border-color: rgb(95, 19, 2);">
+<br>
+<label class="levelLabel">等級 : &nbsp;{{level}}</label>
+<br><br>
+<p style="text-align: center;">
+<button (click)="levelUp(level)" style="width: 35%;background-color: lightgreen;" class="btnB">升級</button>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<button (click)="levelDown(level)" style="width: 35%;background-color: lightcoral;" class="btnB">降級</button>
+</p>
+<label class="levelLabel">攻擊力 : &nbsp;{{attack}}</label>
+<br>
+<label class="levelLabel">防禦力 : &nbsp;{{defence}}</label>
+<br>
+<p style="color: rgb(243, 11, 11);font-size: 16px;">
+  註解: 角色初始等級為1，初始攻擊/防禦為10，每提升一級攻擊*3 防禦*2，降級則除3跟2。
+</p>
+<br>
+<label>自行輸入等級 : </label><input [(ngModel)]="inputLevel">
+<br>
+<p style="text-align: center;">
+<button (click)="setLevel(inputLevel)" style="width: 90%;background-color: lightgray;" class="btnB">修改等級</button>
+</p>
+
+
+</div>
+

@@ -1,0 +1,64 @@
+<!-- <mat-form-field> -->
+  <!-- <mat-label>Choose a date</mat-label> -->
+  <!-- <input matInput [matDatepicker]="picker" [(ngModel)]="inputData" min="2026-01-13"> -->
+  <!-- <mat-hint>MM/DD/YYYY</mat-hint> -->
+  <!-- 可將matIconSuffix置換 matIconPreffix -->
+  <!-- <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle> -->
+   <!-- #picker 為日期選擇器的id -->
+  <!-- <mat-datepicker #picker></mat-datepicker>
+</mat-form-field> -->
+
+<!-- Input type date練習 -->
+<!-- <input type="date" [(ngModel)]="inputData" >
+<p>使用者選擇的日期:{{inputData}}</p> -->
+
+<!-- Icon練習 -->
+<!-- <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="delete"></mat-icon>
+<img src="/delete.svg"> -->
+
+  <div>
+  <input [(ngModel)]="inputData" (keyup)="inputKeyup($event)">
+  <table mat-table [dataSource]="dataSource">
+
+    <!-- Position Column -->
+     <!-- matColumnDef要對應到TS中的displayColumn這個全域變數的內容 -->
+     <!-- html中的matColumnDef後面的ID在TS中的displayColumn一定要有 -->
+    <ng-container matColumnDef="position">
+      <!-- 設定Table的標題名稱 -->
+      <th mat-header-cell *matHeaderCellDef> No. </th>
+      <!-- *matCellDef="let element" 是類似for迴圈 將你的資料一筆一筆撈取 -->
+       <td mat-cell *matCellDef="let element"> {{element.position}} </td>
+    </ng-container>
+
+    <!-- Name Column -->
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef> Name </th>
+      <td mat-cell *matCellDef="let element"> {{element.name}} </td>
+    </ng-container>
+
+    <!-- Weight Column -->
+    <ng-container matColumnDef="weight">
+      <th mat-header-cell *matHeaderCellDef> Weight </th>
+      <td mat-cell *matCellDef="let element"> {{element.weight}} </td>
+    </ng-container>
+
+    <!-- Symbol Column -->
+    <ng-container matColumnDef="symbol">
+      <th mat-header-cell *matHeaderCellDef> Symbol </th>
+      <td mat-cell *matCellDef="let element"> {{element.symbol}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="id">
+      <th mat-header-cell *matHeaderCellDef> ID </th>
+      <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <!-- <mat-paginator [pageSizeOptions]="[5, 10, 20]"
+                 showFirstLastButtons
+                 aria-label="Select page of periodic elements">
+  </mat-paginator> -->
+</div>

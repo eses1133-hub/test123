@@ -1,0 +1,17 @@
+<div class="divA">
+<!-- 練習-BMI -->
+
+<h2 style="color: rgb(34, 4, 94);">BMI計算機</h2>
+<p class="fontBmi">請輸入您的身高體重後，並按下確認。</p>
+<label class="fontBmi">體重 Weight : </label><input [(ngModel)]="inputWeight">
+<label class="fontBmi">&nbsp;(公斤 kg)</label>
+<br><br>
+<label class="fontBmi">身高 Height : </label><input [(ngModel)]="inputHeight">
+<label class="fontBmi">&nbsp;(公分 cm)</label>
+<br><br><br>
+<button (click)="calculateBmi(inputWeight,inputHeight)">確認</button>
+<br><br>
+<label class="fontBmi" [style]="colorBmi">{{resultBmi}}</label>
+<br><br>
+
+</div>

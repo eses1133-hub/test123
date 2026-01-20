@@ -1,0 +1,39 @@
+.blockClass{
+  display: inline-flex;
+  flex-wrap: wrap;
+
+}
+.divClass{
+  //  width: 350px;
+  border: 5px transparent ;
+  border-radius: 10px;
+  background-color: rgb(226, 228, 230);
+  padding: 6px;
+  margin: 9px;
+  font-size: 15px;
+}
+
+table {
+  width: 90%;
+  align-items: left;
+  margin: auto;
+  color: rgb(3, 6, 94);
+  border: 1px solid rgb(2, 60, 41);
+  border-radius: 3px;
+  background-color: rgb(4, 69, 125);
+
+}
+th{
+  border: 1px solid rgb(2, 60, 41);
+  border-radius: 3px;
+  background-color: lightblue;
+  min-width: 200px;
+}
+
+td {
+  border: 1px solid rgb(2, 60, 41);
+  border-radius: 3px;
+  background-color: rgb(227, 245, 245);
+  text-align: center;
+  min-width: 200px;
+}

@@ -1,0 +1,22 @@
+<p class="title">Router練習</p>
+<!-- 使用HTML引用Router -->
+<!-- <button routerLink="/practiceRouter/first">First</button> -->
+
+<!-- 使用TS引用Router -->
+<!-- <button (click)="changeMain()">起始頁</button>
+&nbsp; -->
+<a routerLink="/practiceRouter/first" routerLinkActive="activeCss">First Component</a>
+<br>
+<a routerLink="/practiceRouter/second" routerLinkActive="activeCss">Second Component</a>
+<br><br>
+<button (click)="changeMain()">Router初始頁</button>
+&nbsp;
+<button (click)="changeFirstPage()">First Component</button>
+&nbsp;
+<button (click)="changeSecondPage()">Second Component</button>
+&nbsp;
+<button (click)="changeChildPage()">Child-a Component</button>
+
+<router-outlet></router-outlet>
+
+ <!-- <button (click)="changePage()">First</button> -->

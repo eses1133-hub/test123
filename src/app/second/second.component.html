@@ -1,0 +1,28 @@
+<!-- <p>second works!</p> -->
+
+<p class="title">Second Component : 組件</p>
+<!-- 可用Json做傳遞: userInfo?name 視為userInfo中的name的元素，若為空，需輸入'?'-->
+<label>使用者名稱:&nbsp; {{userName}}</label>
+<br>
+<label>使用者Email:&nbsp; {{userEmail}}</label>
+<br>
+<label>使用者年齡:&nbsp; {{userAge}}</label>
+<hr class="hrClass">
+<button (click)="sendData()">Output輸出</button>
+<br>
+<label style="font-size: 13px;color: rgb(246, 65, 65);">按下按鈕後，會將資料輸出至First Component的下方區塊。</label>
+<br>
+<label>使用者名稱:</label>
+&nbsp;
+<input [(ngModel)]="inputName">
+<br>
+<label>使用者Email:</label>
+&nbsp;
+<input [(ngModel)]="inputEmail">
+<br>
+<label>使用者Age:</label>
+&nbsp;
+<input [(ngModel)]="inputAge">
+<!-- <button routerLink="practiceRouter/first">Return</button> -->
+
+<!-- <h3>InputData的內容:{{inputData2}}</h3> -->

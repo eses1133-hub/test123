@@ -1,0 +1,73 @@
+.title{
+  font-size: 25px;
+  color: rgb(32, 4, 86) ;
+  font-weight: bold;
+  text-align: center;
+}
+
+.selectItem{
+  font-size: 15px;
+  color: rgb(5, 3, 31) ;
+  width: 30%;
+  text-align: center;
+}
+
+.locationDiv{
+  width: 90%;
+  align-items: center;
+  margin: auto;
+  padding: 5px;
+  border: 3px solid rgb(223, 252, 206);
+  background-color: rgb(223, 252, 206);
+  border-radius: 10px;
+}
+
+.elementDiv{
+  width: 90%;
+  align-items: left;
+  margin: auto;
+  padding: 5px;
+  border: 3px solid rgb(252, 216, 216);
+  background-color: rgb(252, 216, 216);
+  border-radius: 10px;
+}
+
+.timeDiv{
+  width: 90%;
+  align-items: left;
+  margin: auto;
+  padding: 5px;
+  border: 3px solid rgb(159, 203, 237);
+  background-color: rgb(159, 203, 237);
+  border-radius: 10px;
+}
+
+.locationCss {
+  border-radius: 50px;
+  border-color: beige;
+  background-color: rgb(152, 218, 139);
+}
+
+.locationCss.active {
+  color:  rgb(89, 87, 87);
+  border-color: rgb(112, 112, 111);
+  background-color: rgb(195, 207, 193);
+}
+
+.elementCss {
+  border-radius: 50px;
+  border-color: beige;
+  background-color: rgb(255, 144, 108);
+}
+
+.elementCss.active {
+  color:  rgb(89, 87, 87);
+  border-color: rgb(112, 112, 111);
+  background-color: rgb(184, 178, 178);
+}
+
+.timeCss {
+  border-radius: 50px;
+  border-color: beige;
+  background-color: rgb(78, 140, 226);
+}
